@@ -4,7 +4,7 @@ import { QueryClient } from "@tanstack/react-query";
 import { Chat, Message, MessageSender } from "@/types";
 import * as Sentry from "@sentry/react-native";
 
-const SOCKET_URL = "http://localhost:8080"; // Replace with your Socket.IO server URL
+const SOCKET_URL = process.env.EXPO_PUBLIC_API_URL; // Replace with your Socket.IO server URL
 
 interface SocketState {
   socket: Socket | null;

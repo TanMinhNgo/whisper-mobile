@@ -3,7 +3,7 @@ import * as Sentry from "@sentry/react-native";
 import { useAuth } from "@clerk/clerk-expo";
 import { useCallback } from "react";
 
-const API_URL = "http://localhost:8080/api"; // Replace with your API URL
+const API_URL = process.env.EXPO_PUBLIC_API_URL + "/api"; // Replace with your API URL
 
 // this is the same thing we did with useEffect setup but it's optimized version - it's better!!
 
